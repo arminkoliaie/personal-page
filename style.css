@@ -9,15 +9,19 @@
   box-sizing: border-box;
 }
 body {
-  font-family: Tahoma, sans-serif;
+  font-family: "Vazirmatn", Tahoma, sans-serif;
   line-height: 1.6;
   background-color: var(--color-card-bg);
   color: var(--color-text);
 }
 header {
+  background: linear-gradient(135deg, #0057d8, #4fb1d8);
+  color: #fff;
+  padding: 40px 20px;
   text-align: center;
-  padding: 20px;
-  background-color: var(--color-card-bg);
+}
+header a{
+  color: #fff;
 }
 main {
   max-width: 800px;
