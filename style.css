@@ -55,7 +55,7 @@ p {
   height: 200px;
   border-radius: 50%;
   margin-bottom: 20px;
-  border: 3px solid var(--color-accent);
+  border: 3px solid  rgba(91, 192, 190, 0.25);
   object-fit: cover;
 }
 .btn {
@@ -73,6 +73,58 @@ p {
   color: var(--color-bg);
   text-decoration: none;
   transform: translateY(-3px);
+}
+.card {
+  background-color: var(--color-surface);
+  padding: 24px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  border: 1px solid rgba(91, 192, 190, 0.25);
+}
+.skills-list {
+  list-style-type: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.skills-list li {
+  background-color: var(--color-accent);
+  color: var(--color-bg);
+  padding: 5px 10px;
+  border-radius: 999px;
+  transition: transform 0.3s ease;
+}
+.skills-list li:hover {
+  transform: translateY(-2px);
+}
+.card h2::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 3px;
+  background-color: var(--color-accent);
+  margin-top: 8px;
+  margin-bottom: 16px;
+}
+.project-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+.project-card {
+  background-color: var(--color-bg);
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid rgba(91, 192, 190, 0.25);
+  transition: transform 0.3s ease;
+}
+.project-card:hover {
+  transform: translateY(-4px);
+}
+.project-links {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
 }
 @keyframes fadeUp {
   from {
