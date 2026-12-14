@@ -14,9 +14,6 @@
   </head>
   <body>
     <header>
-      <img src="./img/image.jpg" alt="تصویر پروفایل من" width="200" />
-      <h1>سلام من آرمین هستم</h1>
-      <p>من در حال یادگیری برنامه‌نویسی فرانت هستم</p>
       <nav>
         <a href="#about">درباره من</a>
         <a href="#goal">هدف من</a>
@@ -27,6 +24,12 @@
     </header>
     <main>
       <section class="card" id="about">
+        <section class="hero">
+          <img src="./img/image.jpg" alt="تصویر پروفایل من" />
+          <h1>سلام، من آرمین هستم</h1>
+          <p>توسعه‌دهنده‌ی فرانت‌اند در حال یادگیری</p>
+          <a href="#projects" class="btn">مشاهده‌ی پروژه‌ها</a>
+        </section>
         <h2>درباره من</h2>
         <p>
           من علاقه‌ی زیادی به طراحی وب دارم و دوست دارم صفحات وب زیبا و
@@ -46,14 +49,11 @@
         <ul>
           <li>HTML</li>
           <li>CSS</li>
-          <ul>
-            <li>Flexbox</li>
-            <li>Grid</li>
-            <li>Responsive Design</li>
-          </ul>
+          <li>Flexbox</li>
+          <li>Grid</li>
+          <li>Responsive Design</li>
           <li>Git</li>
           <li>GitHub</li>
-          <li>JavaScript</li>
         </ul>
       </section>
       <section class="card" id="learning-path">
@@ -66,36 +66,57 @@
         </ol>
       </section>
       <section class="card" id="projects">
-        <article class="project-card">
-          <h3>کافه (Cafe Landing)</h3>
-          <p>یه لندینگ پیج ریسپانسیو برای یه کافه‌ی خیالی با HTML و CSS.</p>
-          <ul>
-            <li>
-              <a
-                href="https://arminkoliaie.github.io/cafe-landing/"
-                target="_blank"
-                rel="noopener noreferrer"
-                >مشاهده‌ی سایت</a
-              >
-            </li>
-            <li>
-              <a
-                href="https://github.com/arminkoliaie/cafe-landing"
-                target="_blank"
-                rel="noopener noreferrer"
-                >کد در GitHub</a
-              >
-            </li>
-            <li>
-              <a
-                href="https://arminkoliaie.github.io/Signup-form"
-                target="_blank"
-                rel="noopener noreferrer"
-                >فرم ثبت‌نام</a
-              >
-            </li>
-          </ul>
-        </article>
+        <h2>پروژه‌های من</h2>
+        <div class="project-list">
+          <article class="project-card">
+            <h3>کافه (Cafe Landing)</h3>
+            <p>یه لندینگ پیج ریسپانسیو برای یه کافه‌ی خیالی با HTML و CSS.</p>
+            <a
+              href="https://arminkoliaie.github.io/cafe-landing/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >مشاهده‌ی سایت</a
+            >
+            <a
+              href="https://github.com/arminkoliaie/cafe-landing"
+              target="_blank"
+              rel="noopener noreferrer"
+              >کد در GitHub</a
+            >
+          </article>
+          <article class="project-card">
+            <h3>فرم ثبت‌نام (Signup Form)</h3>
+            <p>یه فرم ثبت‌نام ریسپانسیو با HTML و CSS.</p>
+            <a
+              href="https://arminkoliaie.github.io/Signup-form/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >مشاهده‌ی سایت</a
+            >
+            <a
+              href="https://github.com/arminkoliaie/Signup-form"
+              target="_blank"
+              rel="noopener noreferrer"
+              >کد در GitHub</a
+            >
+          </article>
+          <article class="project-card">
+            <h3>صفحه‌ی شخصی (Personal Page)</h3>
+            <p>یه صفحه‌ی شخصی ریسپانسیو با HTML و CSS.</p>
+            <a
+              href="https://arminkoliaie.github.io/personal-page/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >مشاهده‌ی سایت</a
+            >
+            <a
+              href="https://github.com/arminkoliaie/personal-page"
+              target="_blank"
+              rel="noopener noreferrer"
+              >کد در GitHub</a
+            >
+          </article>
+        </div>
       </section>
     </main>
     <footer>
