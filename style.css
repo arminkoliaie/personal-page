@@ -1,7 +1,6 @@
 :root {
   --color-bg: #0b132b;
   --color-surface: #1c2541;
-  --color-hover: #3a506b;
   --color-accent: #5bc0be;
   --color-text: #fcfcfc;
   --color-text-muted: #b8c0cc;
@@ -62,16 +61,16 @@ p {
 .btn {
   display: inline-block;
   padding: 10px 20px;
-  background-color: var(--color-surface);
-  color: var(--color-text);
+  background-color: var(--color-accent);
+  color: var(--color-bg);
   border-radius: 5px;
   transition:
     transform 0.3s ease,
     background-color 0.3s ease;
 }
 .btn:hover {
-  background-color: var(--color-hover);
-  color: var(--color-text);
+  background-color: var(--color-text);
+  color: var(--color-bg);
   text-decoration: none;
   transform: translateY(-3px);
 }
