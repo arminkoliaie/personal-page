@@ -6,6 +6,7 @@
   --color-text-muted: #b8c0cc;
 }
 html {
+  scroll-behavior: smooth;
   scroll-padding-top: 80px;
 }
 * {
@@ -77,12 +78,7 @@ footer {
   padding: 20px;
   align-items: center;
 }
-/* .header-inner {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 20px;
-} */
+
 .logo {
   font-size: 1.5rem;
   font-weight: bold;
